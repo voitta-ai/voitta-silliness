@@ -138,6 +138,41 @@ that possible. Sometimes knowing that it has been paused is what does.
 The choice belongs to the person beforehand. A model will not infer it
 from their typing speed and award them a Sabbath Engagement Score.
 
+### 3.1 Curious Without a Scorecard
+
+Someone can be captivated by the work simply because it is interesting.
+A joke reveals a distinction; the distinction suggests an experiment;
+the experiment produces another question. No productivity target is
+needed to keep that sequence going. A roast can even start it. A joke
+that produces only laughter has also fulfilled its purpose.
+
+The marriage-OKR article at What Matters describes a couple organizing
+their relationship around objectives for mind, body, and soul, tracked
+in a spreadsheet. They report that the arrangement helped them.[^okrs]
+Their chosen accounting is not a prerequisite for taking an interest in
+things. Curiosity and play can be worthwhile without a scorecard, just
+as putting work aside need not be justified by increased output later.
+
+In *Eventual Consistency Is the New Agile*, the argument is that cheaper
+incremental execution leaves integration and judgment as the expensive
+part: someone still owns what converges, what conflicts, and what gets
+discarded.[^consistency] Applied here, agents can lower the cost of
+following an interesting tangent while leaving its human owner with
+more possibilities to consider. The person may welcome every one of
+them. Their attention is still involved.
+
+Joel Spolsky's *Fire And Motion* connects steady progress on one's own
+work with resisting the distractions that competitors impose through
+technological churn.[^motion] Our extension is that even discoveries
+from one's own agents can keep pulling attention toward the next thing.
+The pull may be entirely welcome. Choosing when to follow it remains a
+real choice.
+
+Shabbot gives that choice a time boundary. Being curious does not oblige
+you to find out immediately. The next interesting question can wait
+without becoming any less interesting. Eventual consistency has room
+for "after Shabbat."
+
 ## 4. The Arrangement Beforehand
 
 The proposal covers ordinary work that can wait. Before the chosen
@@ -294,6 +329,10 @@ The working group recognizes the irony of turning that sentence into a
 protocol specification. It has nevertheless deferred the implementation
 ticket. That, for once, is the intended result.
 
+Go touch grass. Arrange **beforehand** that the bot will not mow it while
+you do. *Pikuach nefesh* should not be your lawnmower's exception
+handler.[^life]
+
 ---
 
 ## Sources and Attribution
@@ -340,3 +379,23 @@ ticket. That, for once, is the intended result.
     B. Leiba, [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174.html),
     *Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words*.
     Only uppercase uses carry those requirement meanings here.
+
+[^okrs]: Dan and Melissa Murray-Serter,
+    [*Truly, Madly, Deeply Committed to OKRs*](https://www.whatmatters.com/articles/relationship-marriage-okrs-goals),
+    What Matters. Their account describes both the tracking system and
+    the benefits they experienced. It does not establish that everyone
+    ought to organize a relationship that way.
+
+[^consistency]: Gregory Golberg,
+    [*Eventual Consistency Is the New Agile*](https://blog.debedb.com/2026/07/30/eventual-consistency-is-the-new-agile/),
+    especially the final section on integration and owning the merge.
+
+[^motion]: Joel Spolsky,
+    [*Fire And Motion*](https://www.joelonsoftware.com/2002/01/06/fire-and-motion/),
+    6 January 2002. The extension from competitors' imposed distractions
+    to the welcome pull of one's own agent work is ours.
+
+[^life]: Maimonides, *Mishneh Torah*, Hilkhot Shabbat
+    [2:1](https://www.chabad.org/library/article_cdo/aid/935201/jewish/Shabbat-Chapter-2.htm),
+    on setting aside Shabbat restrictions in the face of danger to life,
+    including doubt about such danger.
